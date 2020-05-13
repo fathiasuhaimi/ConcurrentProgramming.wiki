@@ -39,7 +39,7 @@
 </table>             
 
 ### Project Planning
-
+??????????
 ### Selection of Development Tools
 - Netbeans
 - Github
@@ -48,7 +48,7 @@
 - We have allocated task for each member.
 
 ### Program Design
-
+????????
 ### Issues Encountered and Solutions
 - Communication Issue. It is difficult to discuss and communicate within the group about progress of project.
 <img src="https://1.bp.blogspot.com/-3pWMZ59rC-A/XrwNaSrDxwI/AAAAAAAAANE/hvjkYiZTfosjfKqHcYt4ct7FGo5nZu36gCNcBGAsYHQ/s1600/proof.jpeg" alt="proof">
