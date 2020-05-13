@@ -51,5 +51,4 @@
 
 ### Issues Encountered and Solutions
 - Communication Issue. It is difficult to discuss and communicate within the group about progress of project.
-
-
+![kaka](https://trytrytrynew.blogspot.com/p/hahaha.html)
