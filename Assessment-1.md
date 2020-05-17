@@ -21,11 +21,11 @@
     <td>17156631/1</td>
     <td>Programmer</td>
   </tr>
-  <tr>
+  <!--tr>
     <td>Zamil bin Zainol</td>
     <td>17150138/1</td>
     <td>Programmer</td>
-  </tr>
+  </tr-->
   <tr>
     <td>Shakir Aizat bin Shahaimin</td>
     <td>17197822/1</td>
