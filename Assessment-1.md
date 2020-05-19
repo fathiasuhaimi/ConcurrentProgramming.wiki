@@ -4,38 +4,45 @@
   <tr>
     <th>Name</th>
     <th>Matriculation number</th>
-    <th>Responsibility & Contributions</th>
+    <th>Responsibility</th>
+    <th>Contributions</th>
   </tr>
   <tr>
     <td>Nursyafiqah binti Mohd Sarwani</td>
     <td>17072327/1</td>
     <td>Programmer</td>
+    <td></td>
   </tr>
   <tr>
     <td>Nur Farliana Binti Abdul Rahim</td>
     <td>17182473/1</td>
     <td>Programmer</td>
+    <td></td>
   </tr>
   <tr>
     <td>Fathia binti Suhaimi</td>
     <td>17156631/1</td>
     <td>Programmer</td>
+    <td></td>
   </tr>
-  <!--tr>
+  <tr>
     <td>Zamil bin Zainol</td>
     <td>17150138/1</td>
-    <td>Programmer</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Shakir Aizat bin Shahaimin</td>
     <td>17197822/1</td>
-    <td>Programmer</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Rohaimi bin Roslan</td>
     <td>17114897/1</td>
-    <td>Programmer</td>
-  </tr-->
+    <td></td>
+    <td></td>
+  </tr>
 </table>             
 
 ### Project Planning
