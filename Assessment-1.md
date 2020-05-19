@@ -4,7 +4,7 @@
   <tr>
     <th>Name</th>
     <th>Matriculation number</th>
-    <th>Responsibility</th>
+    <th>Responsibility & Contributions</th>
   </tr>
   <tr>
     <td>Nursyafiqah binti Mohd Sarwani</td>
