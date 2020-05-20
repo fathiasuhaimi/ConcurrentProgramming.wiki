@@ -70,8 +70,10 @@
 - Programming Language : Java 
 
 ### Progress of Project
-- We have allocated task for each member. (?)
+- Find team members and allocate task for each of them. 
+- Decide suitable tool and language for the development of program.
 - The design of the program has been decided. (?)
+- Github as our collaboration tool of development.
 
 ### Program Design
    This program is about a multithreading game that will accept three arguments n, t, and m where n>>t. After that, a points is created randomly in a 1000 x 1000 region. A t threads will launch randomly by pick a pair of points to add an edge between them. The game stop after running for m seconds, or when any one thread has failed to form a single edge after 20 attempts. The game will display the number of edges each thread was successfully created.
