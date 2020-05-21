@@ -11,37 +11,37 @@
     <td>Nursyafiqah binti Mohd Sarwani</td>
     <td>17072327/1</td>
     <td>Programmer</td>
-    <td></td>
+    <td>Create project schedule, Program design</td>
   </tr>
   <tr>
     <td>Nur Farliana Binti Abdul Rahim</td>
     <td>17182473/1</td>
     <td>Programmer</td>
-    <td></td>
+    <td>Project Planning</td>
   </tr>
   <tr>
     <td>Fathia binti Suhaimi</td>
     <td>17156631/1</td>
     <td>Programmer</td>
-    <td></td>
+    <td>Project Planning</td>
   </tr>
   <tr>
     <td>Zamil bin Zainol</td>
     <td>17150138/1</td>
     <td>Programmer</td>
-    <td></td>
+    <td>Project Planning</td>
   </tr>
   <tr>
     <td>Shakir Aizat bin Shahaimin</td>
     <td>17197822/1</td>
-    <td></td>
-    <td></td>
+    <td>Programmer</td>
+    <td>Design Program</td>
   </tr>
   <tr>
     <td>Rohaimi bin Roslan</td>
     <td>17114897/1</td>
-    <td></td>
-    <td></td>
+    <td>Programmer</td>
+    <td>Design Program</td>
   </tr>
 </table>             
 
@@ -72,10 +72,8 @@
 ### Progress of Project
 - Find team members and allocate task for each of them. 
 - Decide suitable tool and language for the development of program.
-- The design of the program has been decided. (?)
-- Github as our collaboration tool of development.
-- Testing the program
-- Recording the short demo video of the program
+- Decided Github as our collaboration tool of development.
+- Recorded the short demo video on the progress and planning of the project.
 
 
 ### Program Design
