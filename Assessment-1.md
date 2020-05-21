@@ -80,8 +80,6 @@
    This program is about a multithreading game that will accept three arguments n, t, and m where n>>t. After that, a points is created randomly in a 1000 x 1000 region. A t threads will launch randomly by pick a pair of points to add an edge between them. The game stop after running for m seconds, or when any one thread has failed to form a single edge after 20 attempts. The game will display the number of edges each thread was successfully created.
 
 #### Flowchart
-<img src="https://1.bp.blogspot.com/-EZ_EB4zi_AY/XsZxU043STI/AAAAAAAAANg/BEFL6yT76UQzf5Dtvty3eoOCIeCaM4sqwCPcBGAYYCw/s1600/flowchart.png" alt="flowchart">
-
 <img src="https://1.bp.blogspot.com/-9fwhXsIQDdE/XsZzjW8vEQI/AAAAAAAAANs/jp56vOMA_5MP45khpGDn6Tja8DKFSzRzQCNcBGAsYHQ/s1600/WhatsApp%2BImage%2B2020-05-21%2Bat%2B20.25.48.jpeg" alt="flowchart">
 
 
