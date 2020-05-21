@@ -11,7 +11,7 @@
     <td>Nursyafiqah binti Mohd Sarwani</td>
     <td>17072327/1</td>
     <td>Programmer</td>
-    <td>Create project schedule, Program design</td>
+    <td>Create project schedule, flow chart</td>
   </tr>
   <tr>
     <td>Nur Farliana Binti Abdul Rahim</td>
@@ -29,19 +29,19 @@
     <td>Zamil bin Zainol</td>
     <td>17150138/1</td>
     <td>Programmer</td>
-    <td>Project Planning</td>
+    <td>Analysing the game</td>
   </tr>
   <tr>
     <td>Shakir Aizat bin Shahaimin</td>
     <td>17197822/1</td>
     <td>Programmer</td>
-    <td>Design Program</td>
+    <td>Analysing the game</td>
   </tr>
   <tr>
     <td>Rohaimi bin Roslan</td>
     <td>17114897/1</td>
     <td>Programmer</td>
-    <td>Design Program</td>
+    <td>Deciding Tool Selection</td>
   </tr>
 </table>             
 
