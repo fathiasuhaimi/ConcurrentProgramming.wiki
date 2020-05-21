@@ -28,7 +28,7 @@
   <tr>
     <td>Zamil bin Zainol</td>
     <td>17150138/1</td>
-    <td></td>
+    <td>Programmer</td>
     <td></td>
   </tr>
   <tr>
