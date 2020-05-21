@@ -82,6 +82,8 @@
 #### Flowchart
 <img src="https://1.bp.blogspot.com/-EZ_EB4zi_AY/XsZxU043STI/AAAAAAAAANg/BEFL6yT76UQzf5Dtvty3eoOCIeCaM4sqwCPcBGAYYCw/s1600/flowchart.png" alt="flowchart">
 
+<img src="https://1.bp.blogspot.com/-9fwhXsIQDdE/XsZzjW8vEQI/AAAAAAAAANs/jp56vOMA_5MP45khpGDn6Tja8DKFSzRzQCNcBGAsYHQ/s1600/WhatsApp%2BImage%2B2020-05-21%2Bat%2B20.25.48.jpeg" alt="flowchart">
+
 
 ### Issues Encountered and Solutions
 - Communication Issue. It is difficult to discuss and communicate within the group about progress of project. 
