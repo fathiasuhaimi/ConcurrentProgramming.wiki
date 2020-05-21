@@ -46,7 +46,7 @@
 </table>             
 
 ### Project Planning
-#### Project Objectives 
+#### Project Objective
 - To create a game that implements multithreading.
 
 #### Project Deliverables 
@@ -64,6 +64,8 @@
 - Game Testing 
 - Game Deployment
 
+<img src="https://1.bp.blogspot.com/-J_lM0rnZUHc/XsZ21lXIWAI/AAAAAAAAAN4/AxMDvpIRa9QSZYMqhibYK1r_6NM5kXN0QCNcBGAsYHQ/s1600/gantt.png" alt="gantt chart">
+
 ### Selection of Development Tools
 - IDE : Netbeans
 - Github
@@ -79,7 +81,7 @@
 ### Program Design
    This program is about a multithreading game that will accept three arguments n, t, and m where n>>t. After that, a points is created randomly in a 1000 x 1000 region. A t threads will launch randomly by pick a pair of points to add an edge between them. The game stop after running for m seconds, or when any one thread has failed to form a single edge after 20 attempts. The game will display the number of edges each thread was successfully created.
 
-#### Flowchart
+#### Flow chart
 <img src="https://1.bp.blogspot.com/-9fwhXsIQDdE/XsZzjW8vEQI/AAAAAAAAANs/jp56vOMA_5MP45khpGDn6Tja8DKFSzRzQCNcBGAsYHQ/s1600/WhatsApp%2BImage%2B2020-05-21%2Bat%2B20.25.48.jpeg" alt="flowchart">
 
 
