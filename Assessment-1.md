@@ -79,6 +79,8 @@
 ### Program Design
    This program is about a multithreading game that will accept three arguments n, t, and m where n>>t. After that, a points is created randomly in a 1000 x 1000 region. A t threads will launch randomly by pick a pair of points to add an edge between them. The game stop after running for m seconds, or when any one thread has failed to form a single edge after 20 attempts. The game will display the number of edges each thread was successfully created.
 
+<img src="https://trytrytrynew.blogspot.com/p/blog-page.html" alt="flowchart">
+
 ### Issues Encountered and Solutions
 - Communication Issue. It is difficult to discuss and communicate within the group about progress of project. 
 - Solution: create a whatsapp group so that we can discuss any problems or progress in details.
