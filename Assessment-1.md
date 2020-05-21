@@ -81,6 +81,7 @@
 
 <img src="https://1.bp.blogspot.com/-EZ_EB4zi_AY/XsZxU043STI/AAAAAAAAANg/BEFL6yT76UQzf5Dtvty3eoOCIeCaM4sqwCPcBGAYYCw/s1600/flowchart.png" alt="flowchart">
 
+
 ### Issues Encountered and Solutions
 - Communication Issue. It is difficult to discuss and communicate within the group about progress of project. 
 - Solution: create a whatsapp group so that we can discuss any problems or progress in details.
