@@ -72,8 +72,11 @@
 - Programming Language : Java 
 
 ### Progress of Project
-- Find team members and allocate task for each of them. 
+- Find team members and allocate task for each of them.
+- Deciding on the game.
 - Decide suitable tool and language for the development of program.
+- Identify the objective and deliverables of the project.
+- Create Gantt Chart for project schedule.
 - Decided Github as our collaboration tool of development.
 - Recorded the short demo video on the progress and planning of the project.
 
