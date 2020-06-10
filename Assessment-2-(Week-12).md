@@ -11,40 +11,39 @@
     <td>Nursyafiqah binti Mohd Sarwani</td>
     <td>17072327/1</td>
     <td>Programmer</td>
-    <td></td>
+    <td>Create project schedule, flowchart</td>
   </tr>
   <tr>
     <td>Nur Farliana Binti Abdul Rahim</td>
     <td>17182473/1</td>
     <td>Programmer</td>
-    <td></td>
+    <td>Project Planning</td>
   </tr>
   <tr>
     <td>Fathia binti Suhaimi</td>
     <td>17156631/1</td>
     <td>Programmer</td>
-    <td></td>
+    <td>Project Planning</td>
   </tr>
   <tr>
     <td>Zamil bin Zainol</td>
     <td>17150138/1</td>
     <td>Programmer</td>
-    <td></td>
+    <td>Analysing the game</td>
   </tr>
   <tr>
     <td>Shakir Aizat bin Shahaimin</td>
     <td>17197822/1</td>
     <td>Programmer</td>
-    <td></td>
+    <td>Analysing the game</td>
   </tr>
   <tr>
     <td>Rohaimi bin Roslan</td>
     <td>17114897/1</td>
     <td>Programmer</td>
-    <td></td>
+    <td>Deciding Tool Selection</td>
   </tr>
-</table>             
-
+</table>       
 ### Project Planning
 #### Project Objective
 - To create a game that implements multithreading.
