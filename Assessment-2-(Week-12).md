@@ -71,7 +71,11 @@
 - Programming Language : Java 
 
 ### Progress of Project
-
+% of the project has been developed which includes : 
+- Getting and validating the user input 
+- Creating random points based on user input 
+- Create number of threads based on user input
+- Pick two random points and adding edge between the two edges
 
 
 ### Program Design
