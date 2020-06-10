@@ -1,1 +1,82 @@
-a
+### Group Members
+
+<table style="width:100%">
+  <tr>
+    <th>Name</th>
+    <th>Matriculation number</th>
+    <th>Responsibility</th>
+    <th>Contributions</th>
+  </tr>
+  <tr>
+    <td>Nursyafiqah binti Mohd Sarwani</td>
+    <td>17072327/1</td>
+    <td>Programmer</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Nur Farliana Binti Abdul Rahim</td>
+    <td>17182473/1</td>
+    <td>Programmer</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fathia binti Suhaimi</td>
+    <td>17156631/1</td>
+    <td>Programmer</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Zamil bin Zainol</td>
+    <td>17150138/1</td>
+    <td>Programmer</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Shakir Aizat bin Shahaimin</td>
+    <td>17197822/1</td>
+    <td>Programmer</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Rohaimi bin Roslan</td>
+    <td>17114897/1</td>
+    <td>Programmer</td>
+    <td></td>
+  </tr>
+</table>             
+
+### Project Planning
+#### Project Objective
+- To create a game that implements multithreading.
+
+#### Project Deliverables 
+- Game implements multithreading
+- User is able to input 3 numbers 
+- Game shall create random points in a region based on the input by user
+- Game shall create threads based on the input by the user 
+- Each thread will form an edge between two points without overlapping
+- Game shall if the thread fails to form an edge after 20 attempts or if number of seconds inputted by user has passed 
+- Game shall display the number of edges formed by each thread 
+
+#### Project Schedule/ Activities 
+- Game Design
+- Game Development 
+- Game Testing 
+- Game Deployment
+
+<img src="https://1.bp.blogspot.com/-J_lM0rnZUHc/XsZ21lXIWAI/AAAAAAAAAN4/AxMDvpIRa9QSZYMqhibYK1r_6NM5kXN0QCNcBGAsYHQ/s1600/gantt.png" alt="gantt chart">
+
+### Selection of Development Tools
+- IDE : Netbeans
+- Github
+- Programming Language : Java 
+
+### Progress of Project
+
+
+
+### Program Design
+
+
+
+### Issues Encountered and Solutions
