@@ -11,37 +11,37 @@
     <td>Nursyafiqah binti Mohd Sarwani</td>
     <td>17072327/1</td>
     <td>Programmer</td>
-    <td>Create project schedule, flowchart</td>
+    <td>Create project schedule, flowchart, create threads</td>
   </tr>
   <tr>
     <td>Nur Farliana Binti Abdul Rahim</td>
     <td>17182473/1</td>
     <td>Programmer</td>
-    <td>Project Planning</td>
+    <td>Project Planning, create threads</td>
   </tr>
   <tr>
     <td>Fathia binti Suhaimi</td>
     <td>17156631/1</td>
     <td>Programmer</td>
-    <td>Project Planning</td>
+    <td>Project Planning, developed user input and input validation, generate random coordinates</td>
   </tr>
   <tr>
     <td>Zamil bin Zainol</td>
     <td>17150138/1</td>
     <td>Programmer</td>
-    <td>Analysing the game</td>
+    <td>Analysing the game, code to display the edged formed by each thread and end the game after a certain time </td>
   </tr>
   <tr>
     <td>Shakir Aizat bin Shahaimin</td>
     <td>17197822/1</td>
     <td>Programmer</td>
-    <td>Analysing the game</td>
+    <td>Analysing the game, code to display the edged formed by each thread and end the game after a certain time</td>
   </tr>
   <tr>
     <td>Rohaimi bin Roslan</td>
     <td>17114897/1</td>
     <td>Programmer</td>
-    <td>Deciding Tool Selection</td>
+    <td>Deciding Tool Selection, create threads</td>
   </tr>
 </table>             
 
@@ -80,6 +80,12 @@
 - Decided Github as our collaboration tool of development.
 - Recorded the short demo video on the progress and planning of the project.
 
+50% of the project has been developed which includes : 
+- Getting and validating the user input 
+- Creating random points based on user input 
+- Create number of threads based on user input
+- Pick two random points and adding edge between the two edges
+
 
 ### Program Design
    This program is about a multithreading game that will accept three arguments n, t, and m where n>>t. After that, a points is created randomly in a 1000 x 1000 region. A t threads will launch randomly by pick a pair of points to add an edge between them. The game stop after running for m seconds, or when any one thread has failed to form a single edge after 20 attempts. The game will display the number of edges each thread was successfully created.
@@ -95,3 +101,6 @@
 - Solution: Sharing the progress of the program and deciding on who was the right person to make the short video.
 -Finding suitable application to record the short demo video.
 - Solution: using microsoft game bar on windows 10
+
+### Video 
+[Demo Video](https://drive.google.com/file/d/13mzPMwZOjIbkkPlj7xPIeirWysb12mYE/view?usp=sharing)
