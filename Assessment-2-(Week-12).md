@@ -43,8 +43,10 @@
     <td>Programmer</td>
     <td>Deciding Tool Selection</td>
   </tr>
-</table>       
+</table>     
+  
 ### Project Planning
+
 #### Project Objective
 - To create a game that implements multithreading.
 
