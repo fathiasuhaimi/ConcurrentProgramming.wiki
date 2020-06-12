@@ -97,9 +97,9 @@
 ### Issues Encountered and Solutions
 - Communication Issue. It is difficult to discuss and communicate within the group about progress of project. 
 - Solution: create a whatsapp group so that we can discuss any problems or progress in details.
--Finding right person to make the demo video as the program progress was yet to be done and shared in group.
+- Finding right person to make the demo video as the program progress was yet to be done and shared in group.
 - Solution: Sharing the progress of the program and deciding on who was the right person to make the short video.
--Finding suitable application to record the short demo video.
+- Finding suitable application to record the short demo video.
 - Solution: using microsoft game bar on windows 10
 
 ### Video 
