@@ -64,7 +64,7 @@
 - Game Testing 
 - Game Deployment
 
-<img src="https://1.bp.blogspot.com/-J_lM0rnZUHc/XsZ21lXIWAI/AAAAAAAAAN4/AxMDvpIRa9QSZYMqhibYK1r_6NM5kXN0QCNcBGAsYHQ/s1600/gantt.png" alt="gantt chart">
+<img src="https://1.bp.blogspot.com/-DbXEEH5dpds/XuLlW_8xP4I/AAAAAAAAAPE/3Ejl-eO1CGQhaOKoOw66Nr5NP3uejebmACNcBGAsYHQ/s1600/WhatsApp%2BImage%2B2020-06-12%2Bat%2B06.53.22.jpeg" alt="gantt chart">
 
 ### Selection of Development Tools
 - IDE : Netbeans
