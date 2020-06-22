@@ -88,7 +88,7 @@
 
 100% of the project has been developed which includes :
 - Running the program for m seconds as this method did not work before.
-- Get all the t threads that create the edges by inspect their ID.
+- Get all the t threads to create the edges by inspect their ID.
 
 
 
