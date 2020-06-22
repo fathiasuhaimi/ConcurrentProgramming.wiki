@@ -11,37 +11,37 @@
     <td>Nursyafiqah binti Mohd Sarwani</td>
     <td>17072327/1</td>
     <td>Programmer</td>
-    <td>Create project schedule, flowchart, create threads</td>
+    <td>Create project schedule, Create Flowchart, Develop function to end the game after a number of seconds based on user input</td>
   </tr>
   <tr>
     <td>Nur Farliana Binti Abdul Rahim</td>
     <td>17182473/1</td>
     <td>Programmer</td>
-    <td>Project Planning, create threads</td>
+    <td>Project Planning, Develop the function to display the thread ID that adds edge between coordinates</td>
   </tr>
   <tr>
     <td>Fathia binti Suhaimi</td>
     <td>17156631/1</td>
     <td>Programmer</td>
-    <td>Project Planning, developed user input and input validation, generate random coordinates</td>
+    <td>Project Planning, Task allocation, Developed user input and input validation, Generate random coordinates, Implementing locking mechanism to select two random points to add edge between them </td>
   </tr>
   <tr>
     <td>Zamil bin Zainol</td>
     <td>17150138/1</td>
     <td>Programmer</td>
-    <td>Analysing the game, code to display the edged formed by each thread and end the game after a certain time </td>
+    <td>Project Planning </td>
   </tr>
   <tr>
     <td>Shakir Aizat bin Shahaimin</td>
     <td>17197822/1</td>
     <td>Programmer</td>
-    <td>Analysing the game, code to display the edged formed by each thread and end the game after a certain time</td>
+    <td>Program Design</td>
   </tr>
   <tr>
     <td>Rohaimi bin Roslan</td>
     <td>17114897/1</td>
     <td>Programmer</td>
-    <td>Deciding Tool Selection, create threads</td>
+    <td>Deciding Tool Selection</td>
   </tr>
 </table>             
 
@@ -80,15 +80,14 @@
 - Decided Github as our collaboration tool of development.
 - Recorded the short demo video on the progress and planning of the project.
 
-50% of the project has been developed which includes : 
+100% of the project has been developed which includes : 
 - Getting and validating the user input 
 - Creating random points based on user input 
 - Create number of threads based on user input
 - Pick two random points and adding edge between the two edges
-
-100% of the project has been developed which includes :
 - Running the program for m seconds as this method did not work before.
 - Get all the t threads to create the edges by inspect their ID.
+
 
 
 
