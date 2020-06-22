@@ -86,6 +86,11 @@
 - Create number of threads based on user input
 - Pick two random points and adding edge between the two edges
 
+100% of the project has been developed which includes :
+- Running the program for m seconds as this method did not work before.
+- Get all the t threads that create the edges by inspect their ID.
+
+
 
 ### Program Design
    This program is about a multithreading game that will accept three arguments n, t, and m where n>>t. After that, a points is created randomly in a 1000 x 1000 region. A t threads will launch randomly by pick a pair of points to add an edge between them. The game stop after running for m seconds, or when any one thread has failed to form a single edge after 20 attempts. The game will display the number of edges each thread was successfully created.
