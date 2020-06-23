@@ -97,14 +97,22 @@
 #### Flowchart
 <img src="https://1.bp.blogspot.com/-9fwhXsIQDdE/XsZzjW8vEQI/AAAAAAAAANs/jp56vOMA_5MP45khpGDn6Tja8DKFSzRzQCNcBGAsYHQ/s1600/WhatsApp%2BImage%2B2020-05-21%2Bat%2B20.25.48.jpeg" alt="flowchart">
 
+#### Implementation 
 
+**1. User Input**<br>
+To get the user input from the user, the `Scanner` class was used. An object of the `Scanner` class was created in the main class of the program and the method `nextInt()` was used to read 3 Integer values from the user. One of the requirements of the user input was the number of points should be greater than the number of threads created. To solve this, a `while` loop was used to check the value inserted by the user. If the user inputs an invalid integer value, the program will enter the `while` loop which will keep prompting the user to enter the correct value. The program exits the `while` loop after the user inputs a valid value. <br><br>
+**2. Generating Random Coordinates**<br>
+A class called `coordinate` with attributes for the x-coordinate and y-coordinate was created. To create the random points, a method `createPoints` which takes in an integer and returns a `List` was created. In this method, a `List` of object `coordinate` is created to store the created points. The method `nextDouble()` from the class `ThreadLocalRandom` is used to create the random points of type Double. Th coordinates are stored in the `List`. <br><br>
+**3. Selecting Points & Locking Mechanism**<br>
+A class called `SelectPoints` which implements the `Runnable` interface is created to select random points and create and edge between them. For the locking mechanism to prevent race conditions, an `Arraylist` is synchronized using `Collections.synchronizedList()`. In the `run()` method, the program selects random points in the list that contains the randomly generated points and adds them to a new `List` created within the class. A `for` loop is created within a `try` statement. Inside the loop, to select random points , a `Random` class is used to create random values. The random values represent the index values within the original `List` containing the generated points.The selected points are then removed from the original List and added into a new `List`. The system then prints out the pair of coordinates that have been selected to form an edge between them. If the program fails to select points the program will enter the `catch` statement which will end the game. <br><br>
+**4. Creating Threads**<br>
+In the main class, the threads are created based on the user input. 
 ### Issues Encountered and Solutions
 - Communication Issue. It is difficult to discuss and communicate within the group about progress of project. 
 - Solution: create a whatsapp group so that we can discuss any problems or progress in details.
 - Finding right person to make the demo video as the program progress was yet to be done and shared in group.
 - Solution: Sharing the progress of the program and deciding on who was the right person to make the short video.
 - Finding suitable application to record the short demo video.
-- Solution: using microsoft game bar on windows 10
-
+- Solution: using Screencast-O-Matic software 
 ### Video 
 [Demo Video](https://drive.google.com/file/d/13mzPMwZOjIbkkPlj7xPIeirWysb12mYE/view?usp=sharing)
