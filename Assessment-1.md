@@ -17,7 +17,7 @@
     <td>Nur Farliana Binti Abdul Rahim</td>
     <td>17182473/1</td>
     <td>Programmer</td>
-    <td>Project Planning, Develop the function to display the thread ID that adds edge between coordinates</td>
+    <td>Project Planning, Develop the GUI to accept user input, Develop the function to display the thread ID that adds edge between coordinates</td>
   </tr>
   <tr>
     <td>Fathia binti Suhaimi</td>
@@ -64,7 +64,7 @@
 - Game Testing 
 - Game Deployment
 
-<img src="https://1.bp.blogspot.com/-DbXEEH5dpds/XuLlW_8xP4I/AAAAAAAAAPE/3Ejl-eO1CGQhaOKoOw66Nr5NP3uejebmACNcBGAsYHQ/s1600/WhatsApp%2BImage%2B2020-06-12%2Bat%2B06.53.22.jpeg" alt="gantt chart">
+<img src="https://1.bp.blogspot.com/-giZXWWxjsIA/XvIBBbQerAI/AAAAAAAAAPs/egSzdvHgvUwydPHNrG8dvoEkYjH9VLi3QCNcBGAsYHQ/s1600/WhatsApp%2BImage%2B2020-06-23%2Bat%2B12.05.14.jpeg" alt="gantt chart">
 
 ### Selection of Development Tools
 - IDE : Netbeans
