@@ -106,7 +106,7 @@ A class called `coordinate` with attributes for the x-coordinate and y-coordinat
 **3. Selecting Points & Locking Mechanism**<br>
 A class called `SelectPoints` which implements the `Runnable` interface is created to select random points and create and edge between them. For the locking mechanism to prevent race conditions, an `Arraylist` is synchronized using `Collections.synchronizedList()`. In the `run()` method, the program selects random points in the list that contains the randomly generated points and adds them to a new `List` created within the class. A `for` loop is created within a `try` statement. Inside the loop, to select random points , a `Random` class is used to create random values. The random values represent the index values within the original `List` containing the generated points.The selected points are then removed from the original List and added into a new `List`. The system then prints out the pair of coordinates that have been selected to form an edge between them. If the program fails to select points the program will enter the `catch` statement which will end the game. <br><br>
 **4. Creating Threads**<br>
-In the main class, the threads are created based on the user input. 
+In the main class, the threads are created based on the user input. The `ExecutorInterface` was used when creating the threads by using the `ThreadPool` to create threads. To end the game after an amount of seconds, `awaitTermination` is used. 
 ### Issues Encountered and Solutions
 - Communication Issue. It is difficult to discuss and communicate within the group about progress of project. 
 - Solution: create a whatsapp group so that we can discuss any problems or progress in details.
